@@ -19,7 +19,6 @@ type ExternalAnchorProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
 type PriceItem = {
   name: string;
   price: string;
-  description?: string;
   unit?: string;
 };
 
@@ -40,13 +39,10 @@ const priceList: PriceCategory[] = [
       {
         name: "Maniküre ohne Lack",
         price: "CHF 30",
-        description:
-          "Handbad, Nägel kürzen und feilen, Nagelhautpflege, Handcreme und kurze Handmassage.",
       },
       {
         name: "Maniküre mit Nagellack",
         price: "CHF 40",
-        description: "Maniküre inklusive normalem Nagellack.",
       },
       { name: "Shellac", price: "CHF 50" },
     ],
@@ -91,11 +87,7 @@ const priceList: PriceCategory[] = [
     tone: "mist",
     items: [
       { name: "Shellac entfernen", price: "CHF 20" },
-      {
-        name: "Gel entfernen",
-        price: "CHF 30",
-        description: "Entfernen von Gel mit Glitzer oder aufwendigem Design.",
-      },
+      { name: "Gel entfernen", price: "CHF 30" },
     ],
   },
   {
@@ -295,9 +287,6 @@ function Services() {
                       <span className="price-leader" aria-hidden="true" />
                       <span className="price-amount">{item.price}</span>
                     </div>
-                    {item.description ? (
-                      <p className="price-description">{item.description}</p>
-                    ) : null}
                   </li>
                 ))}
               </ul>

@@ -524,13 +524,6 @@ svg {
   white-space: nowrap;
 }
 
-.price-description {
-  margin: 0.28rem 0 0;
-  color: rgb(43 39 35 / 0.6);
-  font-size: 0.8rem;
-  line-height: 1.55;
-}
-
 .price-notes {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

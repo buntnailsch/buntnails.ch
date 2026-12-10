@@ -165,16 +165,8 @@
 ]
 
 #section("Maniküre", rose)[
-  #item(
-    "Maniküre ohne Lack",
-    "CHF 30",
-    desc: "Handbad, Nägel kürzen und feilen, Nagelhautpflege, Handcreme und kurze Handmassage.",
-  )
-  #item(
-    "Maniküre mit Nagellack",
-    "CHF 40",
-    desc: "Maniküre inklusive normalem Nagellack.",
-  )
+  #item("Maniküre ohne Lack", "CHF 30")
+  #item("Maniküre mit Nagellack", "CHF 40")
   #item("Shellac", "CHF 50")
 ]
 
@@ -231,11 +223,7 @@
 
 #section("Entfernen", mist)[
   #item("Shellac entfernen", "CHF 20")
-  #item(
-    "Gel entfernen",
-    "CHF 30",
-    desc: "Entfernen von Gel mit Glitzer oder aufwendigem Design.",
-  )
+  #item("Gel entfernen", "CHF 30")
 ]
 
 #section("Extras", peach)[
